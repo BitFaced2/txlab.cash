@@ -1,0 +1,15 @@
+name: Guanaco
+tagline: A non-custodial exchange for BCH and fungible CashTokens.
+description: |
+  Guanaco runs liquidity pools on Bitcoin Cash. Traders can swap BCH for
+  fungible CashTokens using liquidity from Guanaco and Cauldron. Liquidity
+  providers can choose a fee tier when creating a Guanaco pool.
+category: defi
+website: https://guanaco.fi/
+freshness: active
+lastVerified: '2026-12-10'
+platforms:
+  - web
+custody: non-custodial
+capabilities:
+  cashtokens: true
